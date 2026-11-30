@@ -22,7 +22,7 @@ $$
 Each classical binary variable $x_i$ is represented using the sign of the expectation value of an associated Pauli operator $P_i$:
 
 $$
-x_i = \operatorname{sgn}(\langle P_i\rangle)
+x_i = sgn(\langle P_i\rangle)
 $$
 
 where
